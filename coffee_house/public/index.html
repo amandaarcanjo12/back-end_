@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoffeeHouse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    
+  
+    <aside class="sidebar-profile">
+      <div class="profile-header">
+        <img id="company-logo" src="img/fc876b62777505.5a9b740221756.png" alt="Logo CoffeeHouse" class="company-logo">
+        <h1 id="company-name" class="company-name">CoffeeHouse</h1>
+      </div>
+
+      <div class="profile-stats">
+        <div class="stat-card">
+          <span id="total-orders" class="stat-value">0</span>
+          <span class="stat-label">Qtd. Pedidos</span>
+        </div>
+        <div class="stat-card">
+          <span id="total-spent" class="stat-value">R$ 0,00</span>
+          <span class="stat-label">Valor Total</span>
+        </div>
+      </div>
+
+    
+      <div class="profile-actions">
+        <button id="logout-btn" class="logout-btn">Sair</button>
+      </div>
+
+     
+      <footer class="profile-footer">
+        <div class="footer-brand">CoffeeHouse</div>
+        <div class="social-icons">
+          <img src="img/application_15072085.png" alt="Instagram" title="Instagram">
+          <img src="img/twitter_1384017.png" alt="Twitter" title="Twitter">
+          <img src="img/tik-tok_3670299.png" alt="TikTok" title="TikTok">
+        </div>
+        <div class="copyright">Copyright-2024</div>
+      </footer>
+    </aside>
+
+    
+    <main class="main-content">
+    
+      <header class="main-header">
+        <button id="auth-btn" class="login-header-btn">Login</button>
+      </header>
+
+     
+      <section class="filters-section">
+        <div id="filters" class="filters-container">
+          <button class="filter-btn active" data-category="">Todos</button>
+          <button class="filter-btn" data-category="café">café</button>
+          <button class="filter-btn" data-category="Lanches">Lanches</button>
+          <button class="filter-btn" data-category="sobremesas">Sobremesas</button>
+        </div>
+      </section>
+
+      
+      <section class="products-section">
+        <div id="products-list" class="products-list">
+         
+        </div>
+
+       
+        <div id="pagination" class="pagination-container">
+          
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+
+  <div id="login-modal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Login</h2>
+        <button id="close-modal" class="close-btn">&times;</button>
+      </div>
+      <form id="login-form" class="modal-form">
+        <div class="form-group">
+          <label for="login-email">Email / Nome</label>
+          <input type="text" id="login-email" placeholder="Digite seu email ou nome" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Senha</label>
+          <input type="password" id="login-password" placeholder="Digite sua senha" required>
+        </div>
+        <div id="login-error" class="error-message"></div>
+        <div class="modal-actions">
+          <button type="button" id="cancel-login" class="btn-cancel">Cancelar</button>
+          <button type="submit" id="submit-login" class="btn-submit">Login</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <template id="product-card-template">
+    <article class="product-card">
+      <div class="product-header">
+        <span class="product-emoji"></span>
+        <h3 class="product-title"></h3>
+      </div>
+      <div class="product-details">
+        <p class="product-info"><strong>Quantidade:</strong> <span class="quantity"></span></p>
+        <p class="product-info"><strong>Tempo de Preparo:</strong> <span class="prep-time"></span> min</p>
+        <p class="product-info"><strong>Preço:</strong> R$ <span class="price"></span></p>
+      </div>
+      <div class="product-actions">
+        <button class="action-btn like-btn">
+          <img src="coração.svg" alt="Curtir" class="icon-svg">
+          <span class="likes-count">0</span>
+        </button>
+        <button class="action-btn comment-btn">
+          <img src="comentário.svg" alt="Comentar" class="icon-svg">
+          <span class="comments-count">0</span>
+        </button>
+      </div>
+  
+      <div class="comment-box hidden">
+        <div class="comments-list"></div>
+        <div class="add-comment-form">
+          <input type="text" class="comment-input" placeholder="Escreva um comentário...">
+          <button class="send-comment">Enviar</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
