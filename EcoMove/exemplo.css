@@ -1,0 +1,18 @@
+.card {
+    background-color: rgb(148, 4, 4);
+    width: 100px;
+    height: 150px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.flexExemplo{
+    background-color: black;
+    display: flex;
+    /*flex-direction: column;*/
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
